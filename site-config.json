@@ -1,0 +1,197 @@
+{
+  "site": {
+    "name": "SteveROS",
+    "tagline": "A humanoid that moves with you",
+    "description": "20-DOF humanoid robot built on ROS2. Open-source hardware and software for the next generation of embodied intelligence.",
+    "url": "https://steveros.dev",
+    "og_image": "/og.png",
+    "favicon": "/favicon.svg"
+  },
+  "navigation": {
+    "items": [
+      { "label": "Technology",  "href": "#technology" },
+      { "label": "Specs",       "href": "#specs" },
+      { "label": "Community",   "href": "#community" },
+      { "label": "Build Log",   "href": "#build-log" }
+    ],
+    "cta": { "label": "GitHub", "href": "https://github.com" },
+    "style": {
+      "position": "fixed",
+      "backdrop_blur": true,
+      "border_radius": "pill",
+      "height": "56px"
+    }
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "order": 1,
+      "type": "hero",
+      "layout": "full_viewport",
+      "background": "warm_50",
+      "overline": "Open source humanoid robotics",
+      "headline": "Built to move.",
+      "subheadline": "A 20-DOF humanoid robot powered by ROS2, designed for research and real-world autonomy.",
+      "cta_primary": { "label": "View on GitHub", "href": "https://github.com" },
+      "cta_secondary": { "label": "Read the docs", "href": "#architecture" },
+      "media": { "type": "video", "src": "/hero.mp4", "poster": "/hero-poster.jpg" }
+    },
+    {
+      "id": "intro",
+      "order": 2,
+      "type": "statement_video",
+      "layout": "half_viewport",
+      "background": "warm_50",
+      "body": "An open-source humanoid built for researchers and builders. Every joint, every gain, every line of code — yours to use, modify, and improve.",
+      "media": { "type": "video", "src": "/demo.mp4", "poster": "/demo-poster.jpg", "caption": "Single motor end-to-end test, RS03 on can0" }
+    },
+    {
+      "id": "technology",
+      "order": 3,
+      "type": "stats_diagram",
+      "layout": "full_viewport",
+      "background": "warm_50",
+      "overline": "What's inside",
+      "headline": "Precision at every joint",
+      "stats": [
+        { "value": "20",        "label": "Degrees of freedom" },
+        { "value": "ROS 2",     "label": "Jazzy Jalisco" },
+        { "value": "3",         "label": "Motor types" },
+        { "value": "100 Hz",    "label": "Control loop" }
+      ],
+      "diagram": { "type": "labeled_robot", "src": "/robot-diagram.svg" }
+    },
+    {
+      "id": "capabilities",
+      "order": 4,
+      "type": "alternating_features",
+      "layout": "scroll",
+      "background": "warm_50",
+      "overline": "Capabilities",
+      "headline": "What it can do",
+      "features": [
+        {
+          "title": "Motor Control",
+          "body": "Robstride RS-series motors over SocketCAN. Position and velocity command interfaces with spline-interpolated trajectories.",
+          "media": { "type": "image", "src": "/motor-control.jpg" },
+          "link": { "label": "See the code", "href": "https://github.com" }
+        },
+        {
+          "title": "VR Teleoperation",
+          "body": "Real-time inverse kinematics with Pink IK solver. Control every joint from a VR headset with sub-frame latency.",
+          "media": { "type": "image", "src": "/vr-teleop.jpg" },
+          "link": { "label": "See the code", "href": "https://github.com" }
+        },
+        {
+          "title": "MuJoCo Simulation",
+          "body": "Full physics simulation matching the production URDF. Validate trajectories and controllers before deploying to hardware.",
+          "media": { "type": "image", "src": "/mujoco-sim.jpg" },
+          "link": { "label": "See the code", "href": "https://github.com" }
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "order": 5,
+      "type": "diagram",
+      "layout": "full_viewport",
+      "background": "dark",
+      "overline": "Architecture",
+      "headline": "How it all connects",
+      "diagram": { "type": "system_flow", "src": "/architecture.svg" },
+      "callouts": [
+        "joint_trajectory_controller with velocity feedforward",
+        "Position + velocity command interfaces",
+        "Pink IK solver for teleoperation",
+        "SocketCAN hardware interface"
+      ],
+      "cta": { "label": "Browse packages", "href": "https://github.com" }
+    },
+    {
+      "id": "specs",
+      "order": 6,
+      "type": "specs_table",
+      "layout": "content_width",
+      "background": "warm_50",
+      "overline": "Hardware",
+      "headline": "The exact specs",
+      "motors": [
+        { "model": "RS04", "joints": "Hip pitch, knee",           "torque": "60 Nm",  "kp": 85,  "kd": 5.0, "velocity": "±15 rad/s" },
+        { "model": "RS03", "joints": "Shoulders, hip roll/yaw",   "torque": "40 Nm",  "kp": 40,  "kd": 4.0, "velocity": "±20 rad/s" },
+        { "model": "RS02", "joints": "Elbow, shoulder yaw, ankle","torque": "14 Nm",  "kp": 30,  "kd": 1.0, "velocity": "±44 rad/s" }
+      ],
+      "system": {
+        "communication": "SocketCAN (can0)",
+        "control_frequency": "100 Hz",
+        "form_factor": "KBot",
+        "dof": 20
+      }
+    },
+    {
+      "id": "community",
+      "order": 7,
+      "type": "three_column_cta",
+      "layout": "content_width",
+      "background": "accent_light",
+      "overline": "Open Source",
+      "headline": "Fork it. Break it. Make it better.",
+      "columns": [
+        {
+          "title": "Build one",
+          "body": "Full hardware BOM and assembly guide. Every part sourced and documented.",
+          "link": { "label": "Hardware guide", "href": "#" }
+        },
+        {
+          "title": "Write code",
+          "body": "ROS2 packages, hardware interface, IK solver. Contribution guide included.",
+          "link": { "label": "Contribute", "href": "https://github.com" }
+        },
+        {
+          "title": "Share research",
+          "body": "Design postmortems, motor tuning docs, architecture decisions. All public.",
+          "link": { "label": "Read the docs", "href": "#" }
+        }
+      ]
+    },
+    {
+      "id": "build-log",
+      "order": 8,
+      "type": "timeline",
+      "layout": "content_width",
+      "background": "warm_50",
+      "overline": "Progress",
+      "headline": "Build log",
+      "entries": [
+        { "date": "2026-02-25", "title": "Hardware interface rewrite complete", "body": "Single motor tested end-to-end with sliders + rviz. Full robot URDF updated." },
+        { "date": "2026-02-20", "title": "Stick-slip root cause found", "body": "High Kp + step commands + gearbox friction. Fixed with lower Kp and trajectory controller." },
+        { "date": "2026-02-15", "title": "K-Scale production gains integrated", "body": "RS02/RS03/RS04 gains from ksim-kbot deploy.py verified on hardware." }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "order": 9,
+      "type": "newsletter",
+      "layout": "narrow",
+      "background": "warm_50",
+      "headline": "Stay in the loop",
+      "body": "Build updates, not spam.",
+      "placeholder": "your@email.com",
+      "cta": { "label": "Subscribe", "href": "#" }
+    },
+    {
+      "id": "footer",
+      "order": 10,
+      "type": "footer",
+      "name": "SteveROS",
+      "tagline": "A humanoid that moves with you",
+      "links": [
+        { "label": "GitHub",  "href": "https://github.com" },
+        { "label": "Docs",    "href": "#" },
+        { "label": "YouTube", "href": "#" },
+        { "label": "Discord", "href": "#" }
+      ],
+      "license": "MIT",
+      "copyright": "SteveROS"
+    }
+  ]
+}

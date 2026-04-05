@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+:root {
+  /* Maximum Green palette */
+  --green-50: #f4f8ef;
+  --green-100: #e8f1de;
+  --green-200: #d2e4bf;
+  --green-300: #b3d196;
+  --green-400: #8db866;
+  --green-500: #5E8C31;
+  --green-600: #527a2b;
+  --green-700: #436324;
+  --green-800: #374f1e;
+  --green-900: #2b3d18;
+  --green-950: #16210c;
+
+  /* Warm neutrals */
+  --warm-50: #fefdfb;
+  --warm-100: #faf6f0;
+  --warm-200: #f3ebe0;
+  --warm-300: #e8dccb;
+  --warm-400: #d1bfa5;
+  --warm-500: #b09a7e;
+  --warm-600: #877562;
+  --warm-700: #5e5044;
+  --warm-800: #3a3129;
+  --warm-900: #262018;
+  --warm-950: #14110d;
+}
+
+@theme inline {
+  --color-green-50: var(--green-50);
+  --color-green-100: var(--green-100);
+  --color-green-200: var(--green-200);
+  --color-green-300: var(--green-300);
+  --color-green-400: var(--green-400);
+  --color-green-500: var(--green-500);
+  --color-green-600: var(--green-600);
+  --color-green-700: var(--green-700);
+  --color-green-800: var(--green-800);
+  --color-green-900: var(--green-900);
+  --color-green-950: var(--green-950);
+
+  --color-warm-50: var(--warm-50);
+  --color-warm-100: var(--warm-100);
+  --color-warm-200: var(--warm-200);
+  --color-warm-300: var(--warm-300);
+  --color-warm-400: var(--warm-400);
+  --color-warm-500: var(--warm-500);
+  --color-warm-600: var(--warm-600);
+  --color-warm-700: var(--warm-700);
+  --color-warm-800: var(--warm-800);
+  --color-warm-900: var(--warm-900);
+  --color-warm-950: var(--warm-950);
+
+  --color-background: var(--green-50);
+  --color-foreground: var(--warm-900);
+
+  --font-display: var(--font-instrument-serif);
+  --font-sans: var(--font-dm-sans);
+  --font-mono: var(--font-ibm-plex-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--green-50);
+  color: var(--warm-900);
+  position: relative;
+}
+
+/* Alternating section backgrounds — green tinted */
+.section-green {
+  background: var(--green-100);
+}
+
+.section-green-soft {
+  background: linear-gradient(180deg, var(--green-50) 0%, var(--green-100) 100%);
+}
+
+/* Film grain overlay for atmosphere */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px;
+}
+
+/* Scroll-driven fade-in animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger children */
+.reveal-stagger > .reveal:nth-child(1) { transition-delay: 0ms; }
+.reveal-stagger > .reveal:nth-child(2) { transition-delay: 80ms; }
+.reveal-stagger > .reveal:nth-child(3) { transition-delay: 160ms; }
+.reveal-stagger > .reveal:nth-child(4) { transition-delay: 240ms; }
+.reveal-stagger > .reveal:nth-child(5) { transition-delay: 320ms; }
+.reveal-stagger > .reveal:nth-child(6) { transition-delay: 400ms; }
+
+/* Hero entrance sequence */
+.hero-enter {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroEnter 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-enter:nth-child(1) { animation-delay: 0.1s; }
+.hero-enter:nth-child(2) { animation-delay: 0.25s; }
+.hero-enter:nth-child(3) { animation-delay: 0.4s; }
+.hero-enter:nth-child(4) { animation-delay: 0.55s; }
+.hero-enter:nth-child(5) { animation-delay: 0.7s; }
+
+@keyframes heroEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Green gradient sweep on hero accent */
+.green-sweep {
+  background: linear-gradient(135deg, var(--green-500), var(--green-400), var(--green-600));
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: sweepGradient 6s ease-in-out infinite;
+}
+
+@keyframes sweepGradient {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Dot grid for dark sections */
+.dot-grid {
+  background-image: radial-gradient(circle, var(--warm-700) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Custom selection color */
+::selection {
+  background: var(--green-200);
+  color: var(--green-900);
+}

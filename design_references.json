@@ -1,0 +1,131 @@
+{
+  "design_references": {
+    "primary_inspiration": [
+      {
+        "name": "Sunday Robotics",
+        "url": "https://www.sunday.ai",
+        "category": "robotics",
+        "notes": "Full-viewport sections, SVG morphing logo animation, warm cream palette, floating pill nav with backdrop blur, Mux-hosted video hero. Built in Next.js."
+      },
+      {
+        "name": "Apple",
+        "url": "https://www.apple.com",
+        "category": "consumer_hardware",
+        "notes": "Pure white backgrounds, sparse powerful copy, one feature per section, enormous whitespace, contextual mega-menu navigation."
+      }
+    ],
+    "robotics_and_hardware": [
+      {
+        "name": "Figure AI",
+        "url": "https://www.figure.ai",
+        "category": "robotics",
+        "notes": "Cinematic video hero, dark aesthetic, sparse 5-item nav, gradient overlays on video backgrounds, aspirational film-trailer feel."
+      },
+      {
+        "name": "1X Technologies",
+        "url": "https://www.1x.tech",
+        "category": "robotics",
+        "notes": "Treats humanoid robot like an Apple product launch. Pre-order CTA, lifestyle product photography, neutral palette, substantial whitespace."
+      },
+      {
+        "name": "Sanctuary AI",
+        "url": "https://www.sanctuary.ai",
+        "category": "robotics",
+        "notes": "High-contrast monochrome, bold hero messaging, 24-column desktop grid, alternating text-image layouts with depth layering."
+      },
+      {
+        "name": "Agility Robotics",
+        "url": "https://www.agilityrobotics.com",
+        "category": "robotics",
+        "notes": "Custom Agility Diatype typeface, warm off-white (#f0eeeb), full-width video hero, spacious modular grid with CSS variable spacing."
+      },
+      {
+        "name": "Apptronik",
+        "url": "https://apptronik.com",
+        "category": "robotics",
+        "notes": "Specs-forward hero with height/weight/runtime. Dark backgrounds, generous section separation, communicates tangible product."
+      },
+      {
+        "name": "Brilliant Labs",
+        "url": "https://brilliant.xyz",
+        "category": "hardware",
+        "notes": "Deep black (#0F0F0F) with acid yellow (#D7FC52) accent, custom FFF Acid Grotesk typeface, video-background hero, open-source positioning."
+      },
+      {
+        "name": "Neuralink",
+        "url": "https://neuralink.com",
+        "category": "hardware",
+        "notes": "Science-textbook aesthetic, Tiempos serif + Untitled Sans, traditional scientific illustrations, scholarly and serious tone."
+      }
+    ],
+    "ai_and_tech": [
+      {
+        "name": "Physical Intelligence",
+        "url": "https://www.pi.website",
+        "category": "ai",
+        "notes": "Ultra-minimal monospace typography, black on white, narrow content column, no imagery or ornamentation. The restraint is the design."
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com",
+        "category": "ai",
+        "notes": "Warm cream (#e8e6dc) with burnt orange (#d97757) accent, serif headlines, interactive SVG globe, responsive clamp() spacing."
+      },
+      {
+        "name": "Linear",
+        "url": "https://linear.app",
+        "category": "developer_tools",
+        "notes": "Dark-mode-first, 9+ title size system, step-based keyframe animations at 2800-3200ms intervals, glowing CTAs, 5-item nav."
+      },
+      {
+        "name": "Stripe",
+        "url": "https://stripe.com",
+        "category": "fintech",
+        "notes": "Iconic animated gradient, six-word value proposition, single primary CTA, generous whitespace, linear scroll narrative."
+      }
+    ],
+    "premium_consumer": [
+      {
+        "name": "Nothing",
+        "url": "https://nothing.tech",
+        "category": "consumer_hardware",
+        "notes": "Strict monochrome only, trusts product photography completely, no dropdowns, brutalist simplicity signals engineering sophistication."
+      },
+      {
+        "name": "Teenage Engineering",
+        "url": "https://teenage.engineering",
+        "category": "consumer_hardware",
+        "notes": "Product-first minimal site, precise 12-column grid (45px margins, 10px gutters), neutral palette, product photography does all emotional work."
+      },
+      {
+        "name": "Polestar",
+        "url": "https://www.polestar.com",
+        "category": "automotive",
+        "notes": "Custom Polestar Unica typeface with tight letter-spacing (-0.075rem), black-and-white with single orange (#F06E00) accent, 4/8/12 column grid."
+      },
+      {
+        "name": "comma.ai",
+        "url": "https://comma.ai",
+        "category": "automotive_ai",
+        "notes": "Dark minimal aesthetic, direct no-nonsense copy, design simplicity mirrors product simplicity."
+      },
+      {
+        "name": "Waymo",
+        "url": "https://waymo.com",
+        "category": "automotive_ai",
+        "notes": "Clean white backgrounds, full-viewport hero video, minimal blue/black accents, restraint signals reliability and trust."
+      }
+    ]
+  },
+  "design_patterns": {
+    "navigation": "5-6 items max, floating/sticky, backdrop-blur glass effect, pill or rounded-corner containers",
+    "hero": "Full-viewport, video or 3D, single headline + single CTA, text constrained to narrow column",
+    "typography": "One distinctive typeface; monospace for engineering credibility, custom serif for warmth",
+    "color_directions": {
+      "warm_neutrals": "Cream/off-white backgrounds, earth-tone accents (Anthropic, Agility, Rivian style)",
+      "high_contrast_monochrome": "Pure black/white, zero ornamentation (Nothing, Physical Intelligence style)"
+    },
+    "whitespace": "60-100px+ between sections, content capped at 1200-1600px width",
+    "animation": "Scroll-driven section transitions, subtle hover states, loading sequences"
+  }
+}

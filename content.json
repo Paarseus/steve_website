@@ -1,0 +1,79 @@
+{
+  "copy": {
+    "hero": {
+      "overline": "Open source humanoid robotics",
+      "headline": "Built to move.",
+      "subheadline": "A 20-DOF humanoid robot powered by ROS2, designed for research and real-world autonomy.",
+      "cta_primary": "View on GitHub",
+      "cta_secondary": "Read the docs"
+    },
+    "intro": {
+      "body": "An open-source humanoid built for researchers and builders. Every joint, every gain, every line of code — yours to use, modify, and improve.",
+      "video_caption": "Single motor end-to-end test, RS03 on can0"
+    },
+    "technology": {
+      "overline": "What's inside",
+      "headline": "Precision at every joint",
+      "stats": [
+        { "value": "20",     "label": "Degrees of freedom" },
+        { "value": "ROS 2",  "label": "Jazzy Jalisco" },
+        { "value": "3",      "label": "Motor types" },
+        { "value": "100 Hz", "label": "Control loop" }
+      ]
+    },
+    "capabilities": {
+      "overline": "Capabilities",
+      "headline": "What it can do",
+      "items": [
+        {
+          "title": "Motor Control",
+          "body": "Robstride RS-series motors over SocketCAN. Position and velocity command interfaces with spline-interpolated trajectories."
+        },
+        {
+          "title": "VR Teleoperation",
+          "body": "Real-time inverse kinematics with Pink IK solver. Control every joint from a VR headset with sub-frame latency."
+        },
+        {
+          "title": "MuJoCo Simulation",
+          "body": "Full physics simulation matching the production URDF. Validate trajectories and controllers before deploying to hardware."
+        }
+      ]
+    },
+    "architecture": {
+      "overline": "Architecture",
+      "headline": "How it all connects",
+      "callouts": [
+        "joint_trajectory_controller with velocity feedforward",
+        "Position + velocity command interfaces",
+        "Pink IK solver for teleoperation",
+        "SocketCAN hardware interface"
+      ]
+    },
+    "specs": {
+      "overline": "Hardware",
+      "headline": "The exact specs"
+    },
+    "community": {
+      "overline": "Open Source",
+      "headline": "Fork it. Break it. Make it better.",
+      "columns": [
+        { "title": "Build one",      "body": "Full hardware BOM and assembly guide. Every part sourced and documented." },
+        { "title": "Write code",     "body": "ROS2 packages, hardware interface, IK solver. Contribution guide included." },
+        { "title": "Share research", "body": "Design postmortems, motor tuning docs, architecture decisions. All public." }
+      ]
+    },
+    "build_log": {
+      "overline": "Progress",
+      "headline": "Build log"
+    },
+    "newsletter": {
+      "headline": "Stay in the loop",
+      "body": "Build updates, not spam."
+    }
+  },
+  "meta": {
+    "title": "SteveROS — A humanoid that moves with you",
+    "description": "20-DOF humanoid robot built on ROS2. Open-source hardware and software for the next generation of embodied intelligence.",
+    "keywords": ["humanoid robot", "ROS2", "open source", "robotics", "teleoperation", "MuJoCo", "Robstride", "KBot"]
+  }
+}
